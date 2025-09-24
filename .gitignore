@@ -1,0 +1,17 @@
+*.class
+*.jar
+*.war
+*.ear
+build/
+target/
+
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db
+
+*.log
